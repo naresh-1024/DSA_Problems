@@ -123,6 +123,7 @@ My LeetCode solutions in Java
 | [1661-average-time-of-process-per-machine](https://github.com/naresh-1024/DSA_Problems/tree/master/1661-average-time-of-process-per-machine) |
 | [1667-fix-names-in-a-table](https://github.com/naresh-1024/DSA_Problems/tree/master/1667-fix-names-in-a-table) |
 | [1729-find-followers-count](https://github.com/naresh-1024/DSA_Problems/tree/master/1729-find-followers-count) |
+| [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/naresh-1024/DSA_Problems/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/naresh-1024/DSA_Problems/tree/master/1978-employees-whose-manager-left-the-company) |
 | [3374-first-letter-capitalization-ii](https://github.com/naresh-1024/DSA_Problems/tree/master/3374-first-letter-capitalization-ii) |
 | [3451-find-invalid-ip-addresses](https://github.com/naresh-1024/DSA_Problems/tree/master/3451-find-invalid-ip-addresses) |
