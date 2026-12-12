@@ -127,6 +127,7 @@ My LeetCode solutions in Java
 | [1731-the-number-of-employees-which-report-to-each-employee](https://github.com/naresh-1024/DSA_Problems/tree/master/1731-the-number-of-employees-which-report-to-each-employee) |
 | [1789-primary-department-for-each-employee](https://github.com/naresh-1024/DSA_Problems/tree/master/1789-primary-department-for-each-employee) |
 | [1873-calculate-special-bonus](https://github.com/naresh-1024/DSA_Problems/tree/master/1873-calculate-special-bonus) |
+| [1907-count-salary-categories](https://github.com/naresh-1024/DSA_Problems/tree/master/1907-count-salary-categories) |
 | [1978-employees-whose-manager-left-the-company](https://github.com/naresh-1024/DSA_Problems/tree/master/1978-employees-whose-manager-left-the-company) |
 | [3374-first-letter-capitalization-ii](https://github.com/naresh-1024/DSA_Problems/tree/master/3374-first-letter-capitalization-ii) |
 | [3451-find-invalid-ip-addresses](https://github.com/naresh-1024/DSA_Problems/tree/master/3451-find-invalid-ip-addresses) |
