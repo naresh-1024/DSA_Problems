@@ -133,6 +133,7 @@ My LeetCode solutions in Java
 | [3374-first-letter-capitalization-ii](https://github.com/naresh-1024/DSA_Problems/tree/master/3374-first-letter-capitalization-ii) |
 | [3421-find-students-who-improved](https://github.com/naresh-1024/DSA_Problems/tree/master/3421-find-students-who-improved) |
 | [3451-find-invalid-ip-addresses](https://github.com/naresh-1024/DSA_Problems/tree/master/3451-find-invalid-ip-addresses) |
+| [3475-dna-pattern-recognition](https://github.com/naresh-1024/DSA_Problems/tree/master/3475-dna-pattern-recognition) |
 | [3497-analyze-subscription-conversion](https://github.com/naresh-1024/DSA_Problems/tree/master/3497-analyze-subscription-conversion) |
 | [3554-find-category-recommendation-pairs](https://github.com/naresh-1024/DSA_Problems/tree/master/3554-find-category-recommendation-pairs) |
 | [3611-find-overbooked-employees](https://github.com/naresh-1024/DSA_Problems/tree/master/3611-find-overbooked-employees) |
