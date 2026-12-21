@@ -136,6 +136,7 @@ My LeetCode solutions in Java
 | [3475-dna-pattern-recognition](https://github.com/naresh-1024/DSA_Problems/tree/master/3475-dna-pattern-recognition) |
 | [3497-analyze-subscription-conversion](https://github.com/naresh-1024/DSA_Problems/tree/master/3497-analyze-subscription-conversion) |
 | [3554-find-category-recommendation-pairs](https://github.com/naresh-1024/DSA_Problems/tree/master/3554-find-category-recommendation-pairs) |
+| [3570-find-books-with-no-available-copies](https://github.com/naresh-1024/DSA_Problems/tree/master/3570-find-books-with-no-available-copies) |
 | [3611-find-overbooked-employees](https://github.com/naresh-1024/DSA_Problems/tree/master/3611-find-overbooked-employees) |
 ## Greedy
 |  |
