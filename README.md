@@ -137,6 +137,7 @@ My LeetCode solutions in Java
 | [3497-analyze-subscription-conversion](https://github.com/naresh-1024/DSA_Problems/tree/master/3497-analyze-subscription-conversion) |
 | [3554-find-category-recommendation-pairs](https://github.com/naresh-1024/DSA_Problems/tree/master/3554-find-category-recommendation-pairs) |
 | [3570-find-books-with-no-available-copies](https://github.com/naresh-1024/DSA_Problems/tree/master/3570-find-books-with-no-available-copies) |
+| [3580-find-consistently-improving-employees](https://github.com/naresh-1024/DSA_Problems/tree/master/3580-find-consistently-improving-employees) |
 | [3611-find-overbooked-employees](https://github.com/naresh-1024/DSA_Problems/tree/master/3611-find-overbooked-employees) |
 ## Greedy
 |  |
