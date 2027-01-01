@@ -315,6 +315,7 @@ My LeetCode solutions in Java
 | ------- |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/naresh-1024/DSA_Problems/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/naresh-1024/DSA_Problems/tree/master/0209-minimum-size-subarray-sum) |
+| [0278-first-bad-version](https://github.com/naresh-1024/DSA_Problems/tree/master/0278-first-bad-version) |
 | [0349-intersection-of-two-arrays](https://github.com/naresh-1024/DSA_Problems/tree/master/0349-intersection-of-two-arrays) |
 | [0367-valid-perfect-square](https://github.com/naresh-1024/DSA_Problems/tree/master/0367-valid-perfect-square) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/naresh-1024/DSA_Problems/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
@@ -525,4 +526,8 @@ My LeetCode solutions in Java
 |  |
 | ------- |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/naresh-1024/DSA_Problems/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/naresh-1024/DSA_Problems/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
